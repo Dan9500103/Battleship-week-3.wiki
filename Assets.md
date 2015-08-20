@@ -2,6 +2,23 @@
 
 ***
 
-- A board design
+## Visuals
 
-- A design for the ships
+- Board design 
+
+- Ships 
+
+- Background of board
+
+- Bullets
+
+
+## Audio
+
+- Sound for ship moving
+
+- Sound for bullets firing
+
+- Sound for impact of bullet into ship
+
+- Background music
