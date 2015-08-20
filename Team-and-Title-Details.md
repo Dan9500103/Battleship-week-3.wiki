@@ -1,2 +1,7 @@
+# Battleship
 
-home page
+***
+
+## Team Members
+### Ben
+### Daniel
