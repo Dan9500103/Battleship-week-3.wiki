@@ -3,5 +3,5 @@
 ***
 
 ## Team Members
-### Ben
-### Daniel
+- **Ben**
+- **Daniel**
